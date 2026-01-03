@@ -40,6 +40,8 @@ router.post(
    *         description: User registered successfully
    *       400:
    *         description: Missing or invalid fields
+   *       409:
+   *         description: Duplicate User Creation with same Email
    */
   register
 );
