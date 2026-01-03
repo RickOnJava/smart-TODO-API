@@ -1,4 +1,7 @@
 import swaggerJSDoc from "swagger-jsdoc";
+import dotenv from "dotenv";
+
+dotenv.config({});
 
 const swaggerOptions = {
   definition: {
@@ -18,8 +21,8 @@ Features:
     },
     servers: [
       {
-        url: "http://localhost:5000",
-        description: "Local Development Server",
+        url: process.env.BACKEND_URL, 
+        description: "API Server",
       },
     ],
     components: {

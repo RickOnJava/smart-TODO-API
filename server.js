@@ -1,6 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
+import cors from "cors";
 
 import swaggerUi from "swagger-ui-express";
 import { swaggerSpec } from "./config/swagger.js";
@@ -14,6 +15,13 @@ dotenv.config({});
 const app = express();
 
 const port = process.env.PORT || 3000;
+
+// ✅ Enable CORS for Swagger & API testing
+app.use(cors({
+  origin: "*", // allow Swagger UI & any client
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 //! Middleware
 app.use(express.json());

@@ -3,6 +3,8 @@
 
 A robust RESTful API backend for a smart todo application built with Node.js and Express. This project demonstrates modern backend development practices including authentication, task management, activity logging, and API documentation.
 
+- **Swagger Documentation** - https://smart-todo-api-0c2v.onrender.com/api-docs
+
 ## Features
 
 - **User Authentication** - Secure user registration and login with JWT tokens
@@ -83,7 +85,7 @@ A robust RESTful API backend for a smart todo application built with Node.js and
 ### Activity Routes
 - `GET /api/activity` - Fetch activity logs
 
-## API Documentation
+## API Documentation Locally
 
 Swagger documentation is available at `http://localhost:5000/api-docs` after starting the server.
 
