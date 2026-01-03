@@ -62,6 +62,7 @@ A robust RESTful API backend for a smart todo application built with Node.js and
     PORT=5000
     MONGO_URI=mongodb://localhost:27017/smart-todo
     JWT_SECRET=your_secret_key_here
+    BACKEND_URL = http://localhost:5000
     ```
 
 4. **Start the server**
